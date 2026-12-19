@@ -3,16 +3,24 @@
 
 let
   pname = "brave-origin";
-  version = "1.101.67";
+  version = "1.102.72";
 
   allArchives = {
     aarch64-linux = {
       url = "https://github.com/brave/brave-browser/releases/download/v${version}/brave-origin_${version}_arm64.deb";
-      hash = "sha256-aX5X1yp3ZZH34lPkol6uZjgVVGwGyKTF/IZceSAvxaQ=";
+      hash = "sha256-1CxRnXvQtI3LvSLef1PRk5m5z9VUFWra7OnNt5821Ug=";
     };
     x86_64-linux = {
       url = "https://github.com/brave/brave-browser/releases/download/v${version}/brave-origin_${version}_amd64.deb";
-      hash = "sha256-e0qMVE1DN3XjDljZJ/Melk57CYtguMrQ8ehPI0puhIY=";
+      hash = "sha256-X9KST9djYBw919kPPvNsrN2XoGisDTKlqKz2WnkiqJI=";
+    };
+    aarch64-darwin = {
+      url = "https://github.com/brave/brave-browser/releases/download/v${version}/brave-origin-v${version}-darwin-arm64.zip";
+      hash = "sha256-cLkgzvSIU6SeCcPEZygNM1CoTuTIyQ7K+qez/i4y07s=";
+    };
+    x86_64-darwin = {
+      url = "https://github.com/brave/brave-browser/releases/download/v${version}/brave-origin-v${version}-darwin-x64.zip";
+      hash = "sha256-KwyxKJ65yoFJrryumQqOtlMHW5DhDt1RvFPCmr6np0I=";
     };
   };
 
