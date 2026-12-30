@@ -14,6 +14,14 @@ let
       url = "https://github.com/brave/brave-browser/releases/download/v${version}/brave-origin_${version}_amd64.deb";
       hash = "sha256-Ud7sYYzLHwlC0acWl89ApW21NOyqyvXg1oL5PHrAGXQ=";
     };
+    aarch64-darwin = {
+      url = "https://github.com/brave/brave-browser/releases/download/v${version}/brave-origin-v${version}-darwin-arm64.zip";
+      hash = "sha256-RO9ZxZ4ztVM9lU5pLh8mVLngvUnfrygrEeBMGhEc/I8=";
+    };
+    x86_64-darwin = {
+      url = "https://github.com/brave/brave-browser/releases/download/v${version}/brave-origin-v${version}-darwin-x64.zip";
+      hash = "sha256-hZebkAYuTzhOdWY8wQw8teJTJgVupOEcqK+wzYFaNew=";
+    };
   };
 
 in
